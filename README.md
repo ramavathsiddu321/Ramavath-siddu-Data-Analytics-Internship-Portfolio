@@ -83,11 +83,11 @@ gantt
     title ApexPlanet 60-Day Capstone Analytics Project
     dateFormat  YYYY-MM-DD
     section Implementation
-    Task 1: Data Wrangling         :active, task1, 2026-04-21, 10d
-    Task 2: Database Ingestion     :task2, 2026-05-01, 14d
-    Task 3: BI & Segmentations     :task3, 2026-05-15, 12d
-    Task 4: Statistical Testing    :task4, 2026-05-27, 16d
-    Task 5: Cloud & ML Integrations:task5, 2026-06-12, 8d
+    Task 1 - Data Wrangling         :active, task1, 2026-04-21, 10d
+    Task 2 - Database Ingestion     :task2, 2026-05-01, 14d
+    Task 3 - BI & Segmentations     :task3, 2026-05-15, 12d
+    Task 4 - Statistical Testing    :task4, 2026-05-27, 16d
+    Task 5 - Cloud & ML Integrations:task5, 2026-06-12, 8d
 ```
 
 ---
