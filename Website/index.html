@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramavath Siddu | Portfolio | Senior Data Analytics & Business Intelligence</title>
+    <!-- SEO Optimization -->
+    <meta name="description" content="Professional data analytics and business intelligence portfolio of Ramavath Siddu, showcasing ECE systems engineering rigor, AIML modeling, Python pipelines, SQLite, Power BI dashboards, and statistical validations.">
+    <meta name="keywords" content="Data Analyst, Business Analyst, BI Analyst, Python, SQL, SQLite, Power BI, DAX, SciPy, Hypothesis Testing, Machine Learning, Cohort Retention, GCP, BigQuery, University of Delhi, Ramavath Siddu, Portfolio">
+    <meta name="author" content="Ramavath Siddu">
+    
+    <!-- Google Fonts: Outfit (headings) & Inter (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Dynamic Custom Cursor Glow (Visual Extra) -->
+    <div class="cursor-glow" id="jsCursorGlow"></div>
+
+    <!-- Navigation Header -->
+    <nav id="mainNavbar">
+        <div class="nav-container">
+            <a href="#home" class="brand-logo" id="logoLink">
+                <span class="brand-name">Ramavath Siddu</span>
+                <span class="brand-subtitle">Data Analytics Portfolio</span>
+            </a>
+            <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinksList">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section">
+        <div class="hero-bg-glows">
+            <div class="glow-1"></div>
+            <div class="glow-2"></div>
+        </div>
+        <div class="hero-container hero-grid">
+            <!-- Left Column: Content -->
+            <div class="hero-content">
+                <span class="hero-badge" id="heroBadge"><i class="fa-solid fa-chart-pie"></i> Premium Enterprise Analytics Portfolio</span>
+                <h1 class="hero-title" id="mainHeroTitle">Ramavath Siddu</h1>
+                <p class="hero-subtitle-gradient" id="mainHeroSubtitle">Data Analytics | Business Intelligence | AI & Machine Learning</p>
+                <p class="hero-summary" id="mainHeroSummary">
+                    Electronics & Communication Engineering (ECE) Major with a Minor in AI & Machine Learning from the University of Delhi. I bridge physical systems engineering and mathematical modeling with predictive analytics, SQL databases, and Power BI dashboards to transform raw operational data into strategic business value.
+                </p>
+                <div class="cta-buttons" id="heroCtaContainer">
+                    <a href="https://github.com/ramavathsiddu321" target="_blank" class="btn btn-primary" id="btnHeroGithub" aria-label="View Github Profile"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://linkedin.com/in/ramavath-siddu-78a05b340" target="_blank" class="btn btn-primary" id="btnHeroLinkedin" aria-label="Connect on LinkedIn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    <a href="#contact" class="btn btn-secondary" id="btnHeroContact" aria-label="Go to contact section"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+                </div>
+            </div>
+            
+            <!-- Right Column: Visual Portrait -->
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img src="portfolio.jpeg" alt="Ramavath Siddu Profile" class="hero-profile-img">
+                    <div class="hero-image-glow"></div>
+                    
+                    <!-- Floating Tech Badges -->
+                    <div class="tech-badge tech-badge-python"><i class="fa-brands fa-python"></i> Python</div>
+                    <div class="tech-badge tech-badge-sql"><i class="fa-solid fa-database"></i> SQL</div>
+                    <div class="tech-badge tech-badge-pandas"><i class="fa-solid fa-table"></i> Pandas</div>
+                    <div class="tech-badge tech-badge-analytics"><i class="fa-solid fa-chart-line"></i> Analytics</div>
+                </div>
+                
+                <!-- Floating Info Badge Below -->
+                <div class="hero-info-badge">
+                    <span class="info-badge-role">Data Analytics Intern</span>
+                    <span class="info-badge-company">ApexPlanet Software Pvt. Ltd.</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" id="heroScrollIndicator">
+            <a href="#about">
+                <span>Explore Portfolio</span>
+                <i class="fa-solid fa-chevron-down animate-bounce"></i>
+            </a>
+        </div>
+    </header>
+
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-reveal">
+        <h2 class="section-title" id="titleAbout">Executive Bio</h2>
+        <div class="about-grid">
+            <div class="about-info" id="aboutInfoContainer">
+                <p class="lead-text">
+                    I translate complex data architectures and raw data logs into clean relational schemas and high-impact business insights.
+                </p>
+                <p>
+                    Leveraging my systems engineering rigor as an ECE student combined with statistical AI/ML models, I completed a comprehensive e-commerce sales analytics internship at **ApexPlanet Software Pvt. Ltd.**
+                </p>
+                <p>
+                    I designed Python-based ETL cleaning pipelines, normalized SQLite database schemas with optimized indexes, established star-schema modeling in Power BI using custom DAX queries, and executed SciPy hypothesis testing (T-Test, ANOVA, Chi-Square, Pearson) to validate spend distributions. To resolve core recruiter review recommendations, I built customer churn cohort retention maps, product recommendation engines, and Google Cloud BigQuery migration blueprints.
+                </p>
+                <div class="about-key-stats" id="aboutStatsGrid">
+                    <div class="key-stat-card">
+                        <h3>B.Tech ECE</h3>
+                        <p>Faculty of Technology, DU</p>
+                    </div>
+                    <div class="key-stat-card">
+                        <h3>AI & ML</h3>
+                        <p>Specialization Minor Track</p>
+                    </div>
+                    <div class="key-stat-card">
+                        <h3>₹139.4M</h3>
+                        <p>Revenue Analyzed</p>
+                    </div>
+                </div>
+                <div class="about-actions" style="margin-top: 2.5rem;">
+                    <a href="../Resume/Resume.md" target="_blank" class="btn btn-primary" id="btnAboutResume"><i class="fa-solid fa-file-invoice"></i> View Professional Resume</a>
+                </div>
+            </div>
+            <div class="about-visual" id="aboutVisualWrapper">
+                <div class="visual-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <i class="fa-solid fa-chart-network visual-icon"></i>
+                            <h3>Systems Analytics</h3>
+                            <p>Applying engineering diagnostics to corporate revenue operations.</p>
+                        </div>
+                        <div class="card-back">
+                            <h3>Core Capabilities</h3>
+                            <ul>
+                                <li>Vectorized Data Wrangling</li>
+                                <li>Relational Schema Indexing</li>
+                                <li>Star-Schema BI Modeling</li>
+                                <li>Statistical Inference & ML</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section scroll-reveal">
+        <h2 class="section-title" id="titleEducation">Academic Foundation</h2>
+        <div class="education-timeline" id="educationTimelineContainer">
+            <div class="education-card">
+                <div class="education-icon"><i class="fa-solid fa-building-columns"></i></div>
+                <div class="education-content">
+                    <span class="education-date">2024 - 2028</span>
+                    <h3>B.Tech in Electronics & Communication Engineering (ECE)</h3>
+                    <h4>Faculty of Technology, University of Delhi</h4>
+                    <p class="education-description">
+                        Core focus on signals and systems, digital signal processing, computing systems engineering, database logic, and advanced mathematics (Linear Algebra, Multivariate Calculus).
+                    </p>
+                    <div class="education-highlights">
+                        <span>Delhi, India</span>
+                        <span>Full-Time Degree</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="education-card">
+                <div class="education-icon"><i class="fa-solid fa-microchip"></i></div>
+                <div class="education-content">
+                    <span class="education-date">Specialization Minor Track</span>
+                    <h3>Minor in Artificial Intelligence & Machine Learning (AIML)</h3>
+                    <h4>Faculty of Technology, University of Delhi</h4>
+                    <p class="education-description">
+                        Rigorous coursework in probability and statistics, neural networks, machine learning algorithms (random forests, regression, clustering), and programming logic.
+                    </p>
+                    <div class="education-highlights">
+                        <span>Statistical ML</span>
+                        <span>Neural Systems</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section scroll-reveal">
+        <h2 class="section-title" id="titleSkills">Technical Skills Matrix</h2>
+        <div class="skills-grid" id="skillsGridContainer">
+            <div class="skills-card-category">
+                <h3><i class="fa-solid fa-code skill-cat-icon"></i> Programming</h3>
+                <div class="skills-list">
+                    <span class="skill-tag"><i class="fa-brands fa-python"></i> Python 3</span>
+                    <span class="skill-tag"><i class="fa-solid fa-database"></i> SQL (SQLite / T-SQL / BigQuery)</span>
+                </div>
+            </div>
+
+            <div class="skills-card-category">
+                <h3><i class="fa-solid fa-book-open skill-cat-icon"></i> Libraries</h3>
+                <div class="skills-list">
+                    <span class="skill-tag">Pandas</span>
+                    <span class="skill-tag">NumPy</span>
+                    <span class="skill-tag">SciPy (stats)</span>
+                    <span class="skill-tag">Matplotlib</span>
+                    <span class="skill-tag">Seaborn</span>
+                </div>
+            </div>
+
+            <div class="skills-card-category">
+                <h3><i class="fa-solid fa-chart-line skill-cat-icon"></i> Analytics</h3>
+                <div class="skills-list">
+                    <span class="skill-tag">Exploratory Data Analysis (EDA)</span>
+                    <span class="skill-tag">Data Cleaning & Profiling</span>
+                    <span class="skill-tag">Business Intelligence (BI)</span>
+                    <span class="skill-tag">Executive Dashboard Design</span>
+                    <span class="skill-tag">Data Storytelling & Reporting</span>
+                </div>
+            </div>
+
+            <div class="skills-card-category">
+                <h3><i class="fa-solid fa-calculator skill-cat-icon"></i> Statistics</h3>
+                <div class="skills-list">
+                    <span class="skill-tag">Hypothesis Testing</span>
+                    <span class="skill-tag">Statistical Validation</span>
+                    <span class="skill-tag">KPI Analysis</span>
+                    <span class="skill-tag">MoM Cohort Churn Modeling</span>
+                </div>
+            </div>
+
+            <div class="skills-card-category" style="grid-column: span 2;">
+                <h3><i class="fa-solid fa-screwdriver-wrench skill-cat-icon"></i> Tools & Infrastructures</h3>
+                <div class="skills-list" style="justify-content: center;">
+                    <span class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git</span>
+                    <span class="skill-tag"><i class="fa-brands fa-github"></i> GitHub & GitHub Pages</span>
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">Jupyter Notebook</span>
+                    <span class="skill-tag">SQLite Studio</span>
+                    <span class="skill-tag">Google Cloud BigQuery (GCP)</span>
+                    <span class="skill-tag">Power BI Desktop</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Timeline Section -->
+    <section id="timeline" class="timeline-section scroll-reveal">
+        <h2 class="section-title" id="titleTimeline">Internship Timeline</h2>
+        <div class="timeline-container" id="timelineContainerBox">
+            <div class="timeline-line"></div>
+            
+            <div class="timeline-item left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content-box">
+                    <span class="timeline-date">Task 1 (10 Days)</span>
+                    <h3>Data Cleaning & Preprocessing</h3>
+                    <p>Cleaned raw Excel records in Python, programmatically dropping duplicates, capping age outliers, and deriving temporal metrics. Exported cleaned datasets.</p>
+                    <span class="timeline-deliverable">Output: Cleaned_Sales_Dataset.csv</span>
+                </div>
+            </div>
+            
+            <div class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content-box">
+                    <span class="timeline-date">Task 2 (14 Days)</span>
+                    <h3>EDA & Business Intelligence</h3>
+                    <p>Migrated transactional records into an SQLite relational database. Developed index optimizations on Customer_ID and Order_Date, programing aggregation SQL views.</p>
+                    <span class="timeline-deliverable">Output: sales_analysis.db & SQL Views</span>
+                </div>
+            </div>
+            
+            <div class="timeline-item left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content-box">
+                    <span class="timeline-date">Task 3 (12 Days)</span>
+                    <h3>Deep-Dive Analysis & Dashboarding</h3>
+                    <p>Connected database to Power BI, formulating star schemas. Developed custom RF-AOV composite indexes to segment customer values using DAX metrics.</p>
+                    <span class="timeline-deliverable">Output: Interactive Power BI Reports</span>
+                </div>
+            </div>
+            
+            <div class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content-box">
+                    <span class="timeline-date">Task 4 (16 Days)</span>
+                    <h3>Data Storytelling & Statistical Validation</h3>
+                    <p>Executed SciPy statistical hypothesis tests (ANOVA, t-test, Chi-Square, Pearson). Proved spend demographics neutrality. Formulated presentations and scripts.</p>
+                    <span class="timeline-deliverable">Output: Slide Deck & Stakeholder Script</span>
+                </div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content-box">
+                    <span class="timeline-date">Task 5 (8 Days)</span>
+                    <h3>Capstone Integration & Portfolio Finalization</h3>
+                    <p>Synthesized final metrics, developed MoM churn cohort tables, item-based collaborative ML recommenders, GCP BigQuery designs, and compiled pages.</p>
+                    <span class="timeline-deliverable">Output: Deployed Web Portal & ML Scripts</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Journey Section -->
+    <section id="journey" class="journey-section scroll-reveal">
+        <h2 class="section-title" id="titleJourney">From Raw Data to Business Decisions</h2>
+        <p class="section-subtitle">How a 60-day engineering workflow turned messy transactional records into clean, validated, predictive corporate assets.</p>
+        
+        <div class="journey-flow" id="journeyFlowContainer">
+            <div class="flow-step">
+                <div class="flow-step-icon"><i class="fa-solid fa-filter"></i></div>
+                <h4>Task 1: Clean Data</h4>
+                <p>Messy transaction logs are programmatically deduplicated and capped in Python, reducing row size to 992 validated sales rows.</p>
+            </div>
+            <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="flow-step">
+                <div class="flow-step-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                <h4>Task 2: Generate Insights</h4>
+                <p>Cleaned CSV data is loaded into normalized SQLite database tables with custom views. KPIs extracted: ₹139.4M revenue and ₹139k AOV.</p>
+            </div>
+            <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="flow-step">
+                <div class="flow-step-icon"><i class="fa-solid fa-chart-column"></i></div>
+                <h4>Task 3: Build Dashboards</h4>
+                <p>Connected SQLite to Power BI. Star-schema DAX metrics isolate an elite core of 125 repeat customers driving 34.7% of platform sales.</p>
+            </div>
+            <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="flow-step">
+                <div class="flow-step-icon"><i class="fa-solid fa-vial"></i></div>
+                <h4>Task 4: Validate Findings</h4>
+                <p>SciPy statistical tests prove customer spend is uniform across gender and age, showing demographic-segregated ad spend is redundant.</p>
+            </div>
+            <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="flow-step">
+                <div class="flow-step-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <h4>Task 5: Deliver Portfolio</h4>
+                <p>Modeled MoM churn cohorts, calculated product recommenders, outlined Google BigQuery migration, and deployed live site.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section scroll-reveal">
+        <h2 class="section-title" id="titleProjects">Project Showcase</h2>
+        
+        <!-- Filter Navigation -->
+        <div class="project-filters" id="projectFiltersContainer">
+            <button class="filter-btn active" data-filter="all">All Modules</button>
+            <button class="filter-btn" data-filter="wrangling">Data Wrangling</button>
+            <button class="filter-btn" data-filter="database">Databases & SQL</button>
+            <button class="filter-btn" data-filter="bi">BI & Dashboarding</button>
+            <button class="filter-btn" data-filter="stats">Statistical Validation</button>
+            <button class="filter-btn" data-filter="advanced">Advanced ML & Cloud</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGridContainer">
+            <!-- Task 1 -->
+            <div class="project-card-item" data-category="wrangling">
+                <div class="project-card-header">
+                    <div class="project-icon-box"><i class="fa-solid fa-broom-wide"></i></div>
+                    <span class="project-number">Task 1</span>
+                </div>
+                <div class="project-card-body">
+                    <h3>Data Wrangling & Quality Assurance</h3>
+                    <div class="card-detail-item"><strong>Objective:</strong> Ingest, profile, and clean raw sales datasets, establishing robust data hygiene pipelines.</div>
+                    <div class="card-detail-item"><strong>Business Problem:</strong> Inflated totals and skewed customer counts caused by duplicate entries and age typos.</div>
+                    <div class="card-detail-item"><strong>Technologies Used:</strong> Python, Pandas, NumPy, OpenPyXL</div>
+                    <div class="card-detail-item"><strong>Key Learnings:</strong> Deduplication mechanisms, outlier boundary caps (ages 18-100), and median demographic imputation.</div>
+                    <div class="card-detail-item"><strong>Skills Developed:</strong> Programmatic cleaning, feature engineering, profiling</div>
+                </div>
+                <div class="project-card-footer">
+                    <a href="https://github.com/ramavathsiddu321/Ramavath-siddu-Data-Analytics-Internship-Portfolio/tree/main/Projects/Task1" target="_blank" class="project-action-link" aria-label="View code on github for Task 1">
+                        Code Repository <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="../Projects/Task1/README.md" target="_blank" class="project-action-link" style="margin-left: 1.5rem;" aria-label="View documentation for Task 1">
+                        Documentation <i class="fa-solid fa-file-lines"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Task 2 -->
+            <div class="project-card-item" data-category="database">
+                <div class="project-card-header">
+                    <div class="project-icon-box"><i class="fa-solid fa-database"></i></div>
+                    <span class="project-number">Task 2</span>
+                </div>
+                <div class="project-card-body">
+                    <h3>Relational Schema Design & SQL KPIs</h3>
+                    <div class="card-detail-item"><strong>Objective:</strong> Model transactional records into normalized tables and write optimized SQL queries.</div>
+                    <div class="card-detail-item"><strong>Business Problem:</strong> Flat files limit analytics scalability and slow down real-time business integrations.</div>
+                    <div class="card-detail-item"><strong>Technologies Used:</strong> SQLite, SQL, Python sqlite3</div>
+                    <div class="card-detail-item"><strong>Key Learnings:</strong> Schema mapping, indexes on keys to speed query times, SQL aggregation views.</div>
+                    <div class="card-detail-item"><strong>Skills Developed:</strong> Database normalizations, query indexing, view programming</div>
+                </div>
+                <div class="project-card-footer">
+                    <a href="https://github.com/ramavathsiddu321/Ramavath-siddu-Data-Analytics-Internship-Portfolio/tree/main/Projects/Task2" target="_blank" class="project-action-link" aria-label="View code on github for Task 2">
+                        Code Repository <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="../Projects/Task2/README.md" target="_blank" class="project-action-link" style="margin-left: 1.5rem;" aria-label="View documentation for Task 2">
+                        Documentation <i class="fa-solid fa-file-lines"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Task 3 -->
+            <div class="project-card-item" data-category="bi">
+                <div class="project-card-header">
+                    <div class="project-icon-box"><i class="fa-solid fa-chart-pie"></i></div>
+                    <span class="project-number">Task 3</span>
+                </div>
+                <div class="project-card-body">
+                    <h3>Customer Value Segmentation & BI Dashboards</h3>
+                    <div class="card-detail-item"><strong>Objective:</strong> Connect databases to Power BI, model star schemas, and build custom RF-AOV segmentation cards.</div>
+                    <div class="card-detail-item"><strong>Business Problem:</strong> Inability to distinguish high-value loyal customers from single-purchase buyers.</div>
+                    <div class="card-detail-item"><strong>Technologies Used:</strong> Power BI Desktop, DAX, Python</div>
+                    <div class="card-detail-item"><strong>Key Learnings:</strong> Composite scoring math, data modeling stars, custom DAX metrics (AOV, CLV).</div>
+                    <div class="card-detail-item"><strong>Skills Developed:</strong> Interactive reporting, value segmentation, DAX scripting</div>
+                </div>
+                <div class="project-card-footer">
+                    <a href="https://github.com/ramavathsiddu321/Ramavath-siddu-Data-Analytics-Internship-Portfolio/tree/main/Projects/Task3" target="_blank" class="project-action-link" aria-label="View code on github for Task 3">
+                        Code Repository <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="../Projects/Task3/README.md" target="_blank" class="project-action-link" style="margin-left: 1.5rem;" aria-label="View documentation for Task 3">
+                        Documentation <i class="fa-solid fa-file-lines"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Task 4 -->
+            <div class="project-card-item" data-category="stats">
+                <div class="project-card-header">
+                    <div class="project-icon-box"><i class="fa-solid fa-calculator-simple"></i></div>
+                    <span class="project-number">Task 4</span>
+                </div>
+                <div class="project-card-body">
+                    <h3>Statistical Inference & Validation</h3>
+                    <div class="card-detail-item"><strong>Objective:</strong> Perform hypothesis testing in SciPy to determine if demographic differences are statistically meaningful.</div>
+                    <div class="card-detail-item"><strong>Business Problem:</strong> Spending marketing capital on gender- or age-segregated campaigns without validation.</div>
+                    <div class="card-detail-item"><strong>Technologies Used:</strong> Python, SciPy (stats), python-pptx</div>
+                    <div class="card-detail-item"><strong>Key Learnings:</strong> ANOVA, t-tests, Chi-Square independence, Pearson correlation matrix. Proving demographic spent neutrality.</div>
+                    <div class="card-detail-item"><strong>Skills Developed:</strong> Hypothesis modeling, statistical rigor, slide presenting</div>
+                </div>
+                <div class="project-card-footer">
+                    <a href="https://github.com/ramavathsiddu321/Ramavath-siddu-Data-Analytics-Internship-Portfolio/tree/main/Projects/Task4" target="_blank" class="project-action-link" aria-label="View code on github for Task 4">
+                        Code Repository <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="../Projects/Task4/README.md" target="_blank" class="project-action-link" style="margin-left: 1.5rem;" aria-label="View documentation for Task 4">
+                        Documentation <i class="fa-solid fa-file-lines"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Task 5 -->
+            <div class="project-card-item" data-category="advanced">
+                <div class="project-card-header">
+                    <div class="project-icon-box"><i class="fa-solid fa-circle-nodes"></i></div>
+                    <span class="project-number">Task 5</span>
+                </div>
+                <div class="project-card-body">
+                    <h3>Advanced ML & Enterprise Cloud Analytics</h3>
+                    <div class="card-detail-item"><strong>Objective:</strong> Deploy monthly cohort churn models, collaborative product recommenders, and cloud warehouse guides.</div>
+                    <div class="card-detail-item"><strong>Business Problem:</strong> Lack of cohort decay models, missing recommendation cross-sales scripts, and local SQLite limits.</div>
+                    <div class="card-detail-item"><strong>Technologies Used:</strong> Python, Pandas, Scikit-Learn, BigQuery SQL, Looker</div>
+                    <div class="card-detail-item"><strong>Key Learnings:</strong> Cosine item-similarities, churn decay indexing, BigQuery daily partitioning, Looker aggregates.</div>
+                    <div class="card-detail-item"><strong>Skills Developed:</strong> Recommender systems, cohort analysis, cloud data engineering</div>
+                </div>
+                <div class="project-card-footer">
+                    <a href="https://github.com/ramavathsiddu321/Ramavath-siddu-Data-Analytics-Internship-Portfolio/tree/main/Projects/Task5" target="_blank" class="project-action-link" aria-label="View code on github for Task 5">
+                        Code Repository <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="../Projects/Task5/README.md" target="_blank" class="project-action-link" style="margin-left: 1.5rem;" aria-label="View documentation for Task 5">
+                        Documentation <i class="fa-solid fa-file-lines"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Gallery Section -->
+    <section id="gallery" class="gallery-section scroll-reveal">
+        <h2 class="section-title" id="titleGallery">Analytical Visualizations</h2>
+        <p class="section-subtitle">Core graphical findings and interactive reporting sheets compiled from the study.</p>
+        
+        <div class="gallery-grid" id="galleryGridContainer">
+            <!-- Item 1 -->
+            <div class="gallery-card">
+                <div class="gallery-image-box">
+                    <img src="../Assets/Screenshots/Customer_Segmentation.png" alt="Customer Value Segmentation" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span><i class="fa-solid fa-chart-network"></i> Inspect Metrics</span>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Customer Value Segmentation</h3>
+                    <p class="gallery-description">
+                        RF-AOV behavioral model dividing customers into tiers based on order volume and monetary spending size.
+                    </p>
+                    <div class="gallery-kpis">
+                        <span><strong>High-Value (4.0%)</strong>: ₹669.7k Avg Spend</span>
+                        <span><strong>Medium-Value (12.8%)</strong>: ₹378.3k Avg Spend</span>
+                        <span><strong>Low-Value (83.2%)</strong>: ₹110.6k Avg Spend</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="gallery-card">
+                <div class="gallery-image-box">
+                    <img src="../Assets/Screenshots/Revenue_By_Category.png" alt="Revenue by Product Category" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span><i class="fa-solid fa-chart-network"></i> Inspect Metrics</span>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Revenue by Product Category</h3>
+                    <p class="gallery-description">
+                        Sales distribution across e-commerce product lines, identifying Electronics as the primary driver.
+                    </p>
+                    <div class="gallery-kpis">
+                        <span><strong>Electronics (36.4%)</strong>: ₹50.8M Revenue</span>
+                        <span><strong>Education (Books) (18.0%)</strong>: ₹25.0M Revenue</span>
+                        <span><strong>Laptops & Mobiles</strong>: 100% of Electronics</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="gallery-card">
+                <div class="gallery-image-box">
+                    <img src="../Assets/Screenshots/Monthly_Revenue_Trend.png" alt="Monthly Sales Performance" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span><i class="fa-solid fa-chart-network"></i> Inspect Metrics</span>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Monthly Sales Performance</h3>
+                    <p class="gallery-description">
+                        Temporal sales analysis identifying March as peak revenue month (₹13.06M) and April as trough.
+                    </p>
+                    <div class="gallery-kpis">
+                        <span><strong>Peak Sales (March)</strong>: ₹13.06M</span>
+                        <span><strong>Trough Sales (April)</strong>: ₹10.05M</span>
+                        <span><strong>Total Gross Sales</strong>: ₹139.4M</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="gallery-card">
+                <div class="gallery-image-box">
+                    <img src="../Assets/Screenshots/Revenue_By_City.png" alt="Geographic Sales Performance" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span><i class="fa-solid fa-chart-network"></i> Inspect Metrics</span>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Geographic Sales Performance</h3>
+                    <p class="gallery-description">
+                        Revenue contribution mapping across Indian metropolitan areas, identifying Patna and Kolkata as key hubs.
+                    </p>
+                    <div class="gallery-kpis">
+                        <span><strong>Patna Hub</strong>: ₹19.3M (13.8% Share)</span>
+                        <span><strong>Kolkata Hub</strong>: ₹18.9M (13.5% Share)</span>
+                        <span><strong>Top-2 Market Share</strong>: 27.3% of Total Sales</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="gallery-card">
+                <div class="gallery-image-box">
+                    <img src="../Projects/Task5/cohort_retention_heatmap.png" alt="Customer Cohort Churn Decay Map" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span><i class="fa-solid fa-chart-network"></i> Inspect Metrics</span>
+                    </div>
+                </div>
+                <div class="gallery-info">
+                    <h3>MoM Customer Cohort Retention Matrix</h3>
+                    <p class="gallery-description">
+                        Seaborn heatmap matrix modeling monthly cohort decay, illustrating a low customer retention benchmark of 4.0%.
+                    </p>
+                    <div class="gallery-kpis">
+                        <span><strong>Month 1 Churn</strong>: ~98% across cohorts</span>
+                        <span><strong>Action Recommendation</strong>: Implement post-purchase loyalty triggers</span>
+                        <span><strong>Cohort Base Period</strong>: Jan 2025 - Jan 2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Metrics Viewer Modal -->
+    <div id="certModal" class="modal">
+        <span class="close-modal" id="closeCertModal">&times;</span>
+        <div class="modal-content-container" id="modalContainer">
+            <div class="modal-certificate-view">
+                <div class="large-placeholder-certificate" id="modalGraphicBox">
+                    <i class="fa-solid fa-chart-pie large-icon" id="modalIcon"></i>
+                    <h2 class="modal-cert-title" id="modalTitle">Metrics Review</h2>
+                    <p class="modal-cert-recipient" id="modalSubtitle">E-Commerce sales analysis</p>
+                    <div class="modal-cert-body" id="modalBodyText">Loading...</div>
+                    <div class="modal-cert-footer" id="modalFooterText">
+                        <span>ApexPlanet Analytics</span>
+                        <span>Interactive view</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+        <h2 class="section-title" id="titleContact">Get In Touch</h2>
+        <div class="contact-grid">
+            <div class="contact-details" id="contactDetailsContainer">
+                <h3>Let's collaborate on data projects!</h3>
+                <p>
+                    I am actively seeking internship and job opportunities in Data Analytics, Business Intelligence, and Analytics Engineering. Reach out directly through the verified handles below.
+                </p>
+                <div class="contact-info-list" id="contactInfoLinks">
+                    <div class="contact-info-item">
+                        <i class="fa-solid fa-envelope contact-info-icon"></i>
+                        <div class="contact-info-text">
+                            <h4>Email</h4>
+                             <p><a href="mailto:cadetsiddu04@ece.du.ac.in" id="linkContactEmail">cadetsiddu04@ece.du.ac.in</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <i class="fa-brands fa-linkedin contact-info-icon"></i>
+                        <div class="contact-info-text">
+                            <h4>LinkedIn</h4>
+                            <p><a href="https://linkedin.com/in/ramavath-siddu-78a05b340" target="_blank" id="linkContactLinkedin">linkedin.com/in/ramavath-siddu-78a05b340</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <i class="fa-brands fa-github contact-info-icon"></i>
+                        <div class="contact-info-text">
+                            <h4>GitHub</h4>
+                            <p><a href="https://github.com/ramavathsiddu321" target="_blank" id="linkContactGithub">github.com/ramavathsiddu321</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <i class="fa-solid fa-phone contact-info-icon"></i>
+                        <div class="contact-info-text">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+917095093154" id="linkContactPhone">+91 70950 93154</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-container" id="contactFormWrapper">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Hi Siddu, I would love to talk about your data projects..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit" id="btnSubmitForm">
+                        <span>Send Message</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+                <div id="formStatus" class="form-status-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="mainFooter">
+        <div class="footer-container">
+            <div class="footer-brand brand-logo" style="align-items: center; text-align: center;">
+                <span class="brand-name">Ramavath Siddu</span>
+                <span class="brand-subtitle">Data Analytics Portfolio</span>
+            </div>
+            <p>Ramavath Siddu | B.Tech ECE Portfolio @ University of Delhi</p>
+            <p class="copyright">&copy; 2026. Crafted with professional engineering rigor for Data Analytics Recruitment.</p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

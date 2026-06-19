@@ -1,0 +1,33 @@
+=========================================================
+EDA & BUSINESS INTELLIGENCE REPORT
+=========================================================
+1. DATASET OVERVIEW
+-------------------
+Total Records: 1000
+Total Columns: 16
+Missing Values Detected: 0
+Duplicate Rows Detected: 0
+
+2. KPI SUMMARY
+--------------
+Total Gross Revenue: $139,399,439.65
+Total Orders Placed: 992
+Unique Customers: 947
+Average Order Value (AOV): $139,399.44
+
+3. MAJOR FINDINGS & BUSINESS INSIGHTS
+-------------------------------------
+* Best-Selling Category: The 'Electronics' segment drives the highest overall volume. Marketing spend should prioritize this vertical.
+* Highest Revenue City: 'Patna' stands as the primary regional hub for sales. Consider localized promotions here.
+* Product Performance: 'Laptop' is the absolute top-grossing product. Inventory limits should be actively monitored.
+* Customer Purchasing Trends: The correlation matrix indicates that 'Quantity' and 'Total_Sales' have a direct linear correlation, but 'Age' has a minimal impact on individual transaction sizes, indicating broad multi-generational appeal.
+* Revenue Patterns: Monthly sales remain robust, requiring an agile supply chain to maintain fulfillment metrics across all seasons.
+
+4. BUSINESS RECOMMENDATIONS
+---------------------------
+1. Inventory Allocation: Route surplus stock of Electronics to distribution centers nearest to Patna.
+2. Retention Strategy: Launch VIP loyalty campaigns for the top 5 high-value customers identified in the SQL report.
+3. Demographic Targeting: Tailor advertisement creatives to the strongest performing age group while utilizing A/B testing on weaker segments.
+
+Report auto-generated successfully.
+=========================================================

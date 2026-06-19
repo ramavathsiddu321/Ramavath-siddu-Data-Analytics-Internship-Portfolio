@@ -1,0 +1,72 @@
+=== 1. Top 5 Products by Revenue ===
+Product    Category  Total_Revenue  Units_Sold
+ Laptop Electronics    25443008.51         970
+ Mobile Electronics    25335573.19        1008
+   Book   Education    25031689.40         977
+   Rice     Grocery    22231711.28         826
+  Chair   Furniture    21521561.48         855
+
+=== 2. Monthly Sales Trends ===
+ Order_Month  Total_Orders  Monthly_Revenue
+           1            81      10905580.72
+           2            86      11511181.46
+           3            89      13059899.94
+           4            80      12222700.17
+           5            85      10984689.25
+           6            83      12912332.64
+           7            83      11746226.80
+           8            75       9448471.22
+           9            79       9179896.29
+          10            84      12500936.50
+          11            77      12627620.22
+          12            98      12299904.44
+
+=== 3. Top Performing Cities (Join Example) ===
+     City  Total_Orders  City_Revenue
+    Patna           152   21920919.55
+  Kolkata           146   21206224.90
+   Mumbai           144   20719444.20
+Bengaluru           135   19870993.53
+Hyderabad           137   19270943.21
+    Delhi           143   19140424.38
+     Pune           110   16246293.48
+     Gaya           126   15813353.33
+  Unknown            15    1815837.47
+
+=== 4. Category Performance ===
+   Category  Order_Count  Avg_Order_Value
+    Grocery          153        145305.30
+Electronics          354        143442.32
+  Education          178        140627.47
+  Furniture          159        135355.73
+    Fashion          156        127153.18
+
+=== 5. Customer Spending Behavior (Top 5) ===
+Customer_ID Customer_Name  Purchases       LTV
+   CUST9510   Customer_15          2 867333.24
+   CUST9510  Customer_345          2 867333.24
+   CUST6845  Customer_337          2 769479.75
+   CUST6845  Customer_385          2 769479.75
+   CUST6532  Customer_187          2 610981.74
+
+=== 6. Age-Group Analysis ===
+Age_Group Gender  Total_Revenue
+    18-25   Male    13259088.47
+    18-25 Female    12440010.76
+    26-35   Male    20258813.15
+    26-35 Female    12692897.00
+    36-50 Female    26073015.01
+    36-50   Male    23873538.21
+    51-65 Female    24618356.04
+    51-65   Male    22788715.41
+
+=== 7. Revenue by Weekday ===
+Order_DayOfWeek  Volume     Revenue
+      Wednesday     146 21549419.11
+       Thursday     150 20512059.97
+         Friday     146 20099668.17
+         Monday     144 19762540.77
+         Sunday     153 19209305.68
+       Saturday     135 19161814.72
+        Tuesday     126 19104631.23
+

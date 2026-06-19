@@ -1,0 +1,58 @@
+======================================================================
+  APEXPLANET TASK 4 — STATISTICAL HYPOTHESIS TESTING RESULTS
+======================================================================
+
+Dataset Shape: 1000 rows x 16 columns
+
+======================================================================
+HYPOTHESIS 1: T-TEST (Gender vs. Total Sales)
+======================================================================
+H0: The average transaction value (Total_Sales) is equal between Male and Female customers.
+H1: The average transaction value (Total_Sales) is different between Male and Female customers.
+Male Customers   - Count: 511, Mean Sales: INR 141,807.34, Std Dev: INR 116,327.98
+Female Customers - Count: 489, Mean Sales: INR 136,883.21, Std Dev: INR 111,788.03
+T-statistic: 0.6820
+P-value: 0.495389
+Statistically Significant at 95% confidence level? False
+Business Interpretation: Since p-value (0.495389) is greater than 0.05, we fail to reject the null hypothesis. There is no statistically significant difference in customer spending behavior by gender.
+
+======================================================================
+HYPOTHESIS 2: ANOVA (Age Group vs. Total Sales)
+======================================================================
+H0: The average transaction value (Total_Sales) is equal across all age groups.
+H1: At least one age group has a different average transaction value (Total_Sales).
+Group Breakdowns:
+  - Group 18-25: Count: 158, Mean Sales: INR 141,038.59, Std Dev: INR 109,151.21
+  - Group 26-35: Count: 219, Mean Sales: INR 135,307.47, Std Dev: INR 118,718.67
+  - Group 36-50: Count: 316, Mean Sales: INR 144,189.31, Std Dev: INR 112,121.07
+  - Group 51-65: Count: 307, Mean Sales: INR 136,544.57, Std Dev: INR 115,597.87
+F-statistic: 0.3538
+P-value: 0.786434
+Statistically Significant at 95% confidence level? False
+Business Interpretation: Since p-value (0.786434) is greater than 0.05, we fail to reject the null hypothesis. Customer age group does not have a statistically significant impact on transaction value.
+
+======================================================================
+HYPOTHESIS 3: CHI-SQUARE TEST (Gender vs. Product Category Purchased)
+======================================================================
+H0: Customer gender and product category purchased are independent (no association).
+H1: Customer gender and product category purchased are dependent (significant association).
+Contingency Table (Gender x Category):
+Category  Education  Electronics  Fashion  Furniture  Grocery
+Gender                                                       
+Female           96          158       89         74       72
+Male             82          196       67         85       81
+Chi-square Statistic: 9.0936
+P-value: 0.058802
+Degrees of Freedom: 4
+Statistically Significant at 95% confidence level? False
+Business Interpretation: Since p-value (0.058802) is greater than 0.05, we fail to reject the null hypothesis. Customer gender and product category preference are independent (no significant association exists).
+
+======================================================================
+HYPOTHESIS 4: CORRELATION TEST (Customer Age vs. Total Sales)
+======================================================================
+H0: There is no linear correlation between customer age and total sales value (correlation coefficient r = 0).
+H1: There is a significant linear correlation between customer age and total sales value (correlation coefficient r != 0).
+Pearson Correlation Coefficient r: 0.0013
+P-value: 0.967395
+Statistically Significant at 95% confidence level? False
+Business Interpretation: Since p-value (0.967395) is greater than 0.05, we fail to reject the null hypothesis. There is no statistically significant correlation between customer age and purchase size, indicating an age-independent buying pattern.
