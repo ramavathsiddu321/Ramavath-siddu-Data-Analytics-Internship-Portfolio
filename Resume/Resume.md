@@ -1,7 +1,7 @@
 # RAMAVATH SIDDU
 **Data Analyst | Business Analyst | Analytics Intern**
 📍 Delhi, India | 📞 +91 70950 93154 | ✉️ [cadetsiddu04@ece.du.ac.in](mailto:cadetsiddu04@ece.du.ac.in)
-🔗 [LinkedIn Profile](https://www.linkedin.com/in/ramavath-siddu-78a05b340) | 🖥️ [GitHub Profile](https://github.com/ramavathsiddu321) | 🌐 [Interactive Portfolio](https://ramavathsiddu321.github.io/Ramavath-siddu-Data-Analytics-Internship-Portfolio/Website/)
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/ramavath-siddu-78a05b340) | 🖥️ [GitHub Profile](https://github.com/ramavathsiddu321) | 🌐 [Interactive Portfolio](https://ramavathsiddu321.github.io/Ramavath-siddu-Data-Analytics-Internship-Portfolio/)
 
 ---
 

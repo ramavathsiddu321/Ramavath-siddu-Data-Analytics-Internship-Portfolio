@@ -74,11 +74,11 @@ git push -u origin main
 4. Under the **Build and deployment** settings:
    * **Source**: Select `Deploy from a branch`.
    * **Branch**: Under the dropdown menus, select `main`.
-   * **Folder**: In the next dropdown, choose `/Website` (or select `/ (root)` if you move your web files to root. For this layout, select `main` branch and the folder where `index.html` sits, which is `/Website`).
+   * **Folder**: In the next dropdown, choose `/ (root)` (since we moved the website files index.html, style.css, and script.js to the root folder of the repository for clean deployment).
    * Click **Save**.
 
 ### Step 5: Verify Deployment
 1. Wait 1 to 2 minutes for GitHub Actions to compile and deploy the site.
 2. Refresh the GitHub Pages settings tab. A message will appear at the top:  
-   *`"Your site is live at https://ramavathsiddu321.github.io/Ramavath-siddu-Data-Analytics-Internship-Portfolio/Website/"`*
+   *`"Your site is live at https://ramavathsiddu321.github.io/Ramavath-siddu-Data-Analytics-Internship-Portfolio/"`*
 3. Click the link to test rendering, responsiveness, filters, modals, and counter animations.

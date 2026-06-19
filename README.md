@@ -1,7 +1,7 @@
 # 📊 E-Commerce Sales Analytics Portfolio
 ### 🚀 Capstone Project Portfolio | Ramavath Siddu
 **Host Organization:** ApexPlanet Software Pvt. Ltd. (2-Month Data Analytics Internship | April 21, 2026 – June 19, 2026)  
-**Interactive Web Portfolio:** [Live GitHub Pages View](https://ramavathsiddu321.github.io/Ramavath-siddu-Data-Analytics-Internship-Portfolio/Website/)
+**Interactive Web Portfolio:** [Live GitHub Pages View](https://ramavathsiddu321.github.io/Ramavath-siddu-Data-Analytics-Internship-Portfolio/)
 
 ---
 
@@ -161,4 +161,4 @@ gantt
 * **LinkedIn**: [linkedin.com/in/ramavath-siddu-78a05b340](https://www.linkedin.com/in/ramavath-siddu-78a05b340)
 * **Email**: [cadetsiddu04@ece.du.ac.in](mailto:cadetsiddu04@ece.du.ac.in)
 * **Phone**: +91 70950 93154
-* **Interactive Web Portal**: [GitHub Pages Live Link](https://ramavathsiddu321.github.io/Ramavath-siddu-Data-Analytics-Internship-Portfolio/Website/)
+* **Interactive Web Portal**: [GitHub Pages Live Link](https://ramavathsiddu321.github.io/Ramavath-siddu-Data-Analytics-Internship-Portfolio/)
